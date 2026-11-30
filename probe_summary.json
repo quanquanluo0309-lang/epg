@@ -1,0 +1,27 @@
+{
+ "total": 18266,
+ "stats": {
+  "ok": 12220,
+  "dead": 4359,
+  "variant-fail": 480,
+  "timeout": 1177,
+  "skip": 30
+ },
+ "dead_details": {
+  "http-403": 1201,
+  "connect/transfer-timeout": 1177,
+  "http-404": 1001,
+  "http-429": 522,
+  "dns-fail": 457,
+  "conn-refused": 270,
+  "html/xml-body": 268,
+  "variant-http-429": 233,
+  "unrecognized-body": 160,
+  "tls-fail": 118,
+  "variant-http-404": 97,
+  "variant-http-000": 97,
+  "http-400": 85,
+  "http-500": 53,
+  "http-502": 42
+ }
+}
