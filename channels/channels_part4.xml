@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
+  <channel site="airtelxstream.in" lang="en" xmltv_id="SalaamTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SALAAM_TV">Salaam TV</channel>
+  <channel site="playtv.unifi.com.my" lang="my" xmltv_id="SalamTV.id@SD" site_id="20000070">Salam HD</channel>
+  <channel site="epg.iptvx.one" lang="ru" xmltv_id="Salyam.ru@SD" site_id="salam">Салям</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="SamacharPlus24x7.in@SD" site_id="1281">Samachar 24 News</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SamsungWildlife.us@SD" site_id="SamsungTVPlus/us#USBA3000043LH">Samsung Wild Life</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="SanaPlus.in@SD" site_id="1284">Sana Plus TV</channel>
+  <channel site="dishtv.in" lang="en" xmltv_id="SandeshNews.in@SD" site_id="143755">Sandesh News</channel>
+  <channel site="sky.com" lang="en" xmltv_id="SangatTV.uk@SD" site_id="GB#3355">Sangat</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SangeetBangla.in@SD" site_id="LIVETV_LIVETVCHANNEL_SANGEET_BANGLA">Sangeet Bangla</channel>
   <channel site="dishtv.in" lang="en" xmltv_id="SangeetBhojpuri.in@SD" site_id="143757">Sangeet Bhojpuri</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SangeetMarathi.in@SD" site_id="LIVETV_LIVETVCHANNEL_SANGEET_MARATHI">Sangeet Marathi</channel>
@@ -13,12 +21,10 @@
   <channel site="airtelxstream.in" lang="en" xmltv_id="SantvaniChannel.in@SD" site_id="LIVETV_LIVETVCHANNEL_SANTVANI">Santvani</channel>
   <channel site="sat.tv" lang="en" xmltv_id="Sat7Arabic.cy@SD" site_id="1#33#Sat-7 Arabic">Sat-7 Arabic</channel>
   <channel site="sat.tv" lang="en" xmltv_id="Sat7Kids.cy@SD" site_id="1#33#Sat-7 Kids">Sat-7 Kids</channel>
-  <channel site="airtelxstream.in" lang="en" xmltv_id="SathiyamTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SATHIYAM_TV">Sathiyam TV</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SatsangTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SATSANG">Satsang</channel>
   <channel site="osn.com" lang="en" xmltv_id="SaudiThaqafiyaTV.sa@SD" site_id="9047">Al Thaqafeya</channel>
   <channel site="webtv.delta.nl" lang="nl" xmltv_id="SchieTV.nl@SD" site_id="3061">Schie TV</channel>
   <channel site="distro.tv" lang="en" xmltv_id="SchwabNetwork.us@SD" site_id="36454">Schwab Network</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="SciFi.pl@SD" site_id="scifi-universal-20">SCI FI</channel>
   <channel site="tv2go.t-2.net" lang="sl" xmltv_id="SciFi.rs@SD" site_id="1000614">Sci Fi</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="ScienceVieTV.fr@SD" site_id="63">SCIENCE &amp;amp; VIE TV</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ScrippsNews.us" site_id="Roku/all#d3f36d4a35fa5f40a24b96a51556b9b5">Scripps News</channel>
@@ -52,15 +58,20 @@
   <channel site="tvtv.us" lang="en" xmltv_id="ShoutFactoryTV.us@SD" site_id="111132">Shout Factory TV</channel>
   <channel site="digiturk.com.tr" lang="tr" xmltv_id="ShowTV.tr@SD" site_id="294">SHOW TV</channel>
   <channel site="ipko.tv" lang="tr" xmltv_id="ShowTurk.tr@SD" site_id="show-turk">Show Türk</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="Showtime2.us@East" site_id="us#69032265/showtime-2-east">Showtime 2 (East)</channel>
   <channel site="ontvtonight.com" lang="en" xmltv_id="ShowtimeFamilyZone.us@East" site_id="us#69049896/showtime-familyzone-east">Showtime FamilyZone (East)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="ShowtimeShowcase.us@East" site_id="us#69032257/showtime-showcase-hdtv-east">Showtime Showcase HDTV (East)</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="ShubhTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SHUBH_TV">Shubh TV</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="ShubhsandeshTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV">Shubhsandesh TV</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SirippoliTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SIRIPPOLI">Sirippoli</channel>
   <channel site="maxtvgo.mk" lang="mk" xmltv_id="Sitel.mk" site_id="13">Сител HD</channel>
+  <channel site="telkussa.fi" lang="fi" xmltv_id="Sjuan.se@SD" site_id="27">Sjuan</channel>
+  <channel site="mytelly.co.uk" lang="en" xmltv_id="SkyKids.uk@SD" site_id="2394/sky-kids">Sky Kids</channel>
   <channel site="sky.com" lang="en" xmltv_id="SkyNews.ie@SD" site_id="GB#1406">Sky News</channel>
   <channel site="osn.com" lang="en" xmltv_id="SkyNewsArabia.ae" site_id="2015">Sky News Arabia HD</channel>
   <channel site="sky.com" lang="it" xmltv_id="SkyNewsArabia.ae@HD" site_id="IT#5424">Sky News Arabia HD</channel>
   <channel site="osn.com" lang="en" xmltv_id="SkyNewsArabia.ae@SD" site_id="2015">Sky News Arabia HD</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SkyNewsWeather.uk" site_id="Flash/epg#sky-news-weather">Sky News Weather</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="SkyRacing1.au@SD" site_id="Foxtel/epg#SRA">Sky Racing 1</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="SlagerMuzika.cz@SD" site_id="10102">Slager muzika HD</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="SlagerOriginal.cz@SD" site_id="10101">Slager original HD</channel>
@@ -78,9 +89,10 @@
   <channel site="dishtv.in" lang="en" xmltv_id="SongdewTV.in@SD" site_id="142920">Songdew</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="SonicTV.us@SD" site_id="Plex/au#697140a85d851f5e69414688-62ba4aaff663580a7238f327">Sonic TV</channel>
   <channel site="sky.com" lang="de" xmltv_id="SonnenklarTV.de@SD" site_id="DE#32">Sonnenklar TV</channel>
-  <channel site="airtelxstream.in" lang="en" xmltv_id="SonyAath.in@SD" site_id="LIVETV_LIVETVCHANNEL_SONY_8">SONY AATH</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="SonyChannel.br@SD" site_id="SET">Sony</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="SonyChannel.mx@SD" site_id="sony_mexico">Canal Sony (México)</channel>
   <channel site="mi.tv" lang="es" xmltv_id="SonyChannelAndes.us@HD" site_id="ar#sony">Sony</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="SonyChannelAndes.us@SD" site_id="ar#sony">Sony</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SonyEntertainmentTelevision.in@HD" site_id="LIVETV_LIVETVCHANNEL_SET_HD">SET HD</channel>
   <channel site="nowplayer.now.com" lang="zh" xmltv_id="SonyMax.in@SD" site_id="772">Sony MAX</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="SonyMovies.us@SD" site_id="69091">Sony Movies</channel>
@@ -95,6 +107,7 @@
   <channel site="dstv.com" lang="en" xmltv_id="SowetoTV.za@SD" site_id="zaf#251">Soweto TV</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Soyuz.ru@SD" site_id="soyuz">Союз</channel>
   <channel site="digiturk.com.tr" lang="tr" xmltv_id="SozcuTV.tr@SD" site_id="544">SÖZCÜ TV</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Space.ar@Alternate" site_id="cl#space">Space</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Space.ar@Panregional" site_id="space_panregional">Canal Space (Panregional)</channel>
   <channel site="xumo.tv" lang="en" xmltv_id="SpaceLivepoweredbysen.uk@SD" site_id="300#99951545">Space Live Powered by Sen</channel>
   <channel site="shahid.mbc.net" lang="en" xmltv_id="SpacetoonArabic.ae@SD" site_id="409390">Spacetoon</channel>
@@ -102,10 +115,8 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="SparkTV.uk@SD" site_id="Roku/all#eb1dbd690001553eacdf32d7b155b933">SPARK TV</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="SparkTVLightLove.us@SD" site_id="Plex/ca#647f8d22a2fc3fadb4721685-673d2a870d39ac306d6f2ceb">Spark TV Light &amp;amp;amp; Love</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="Spektrum.cz@SD" site_id="10060">Spektrum HD</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Spektrum.hu" site_id="Spektrum+%28hu%29">Spektrum (hu)</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Spektrum.hu@SD" site_id="Spektrum+%28hu%29">Spektrum (hu)</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="SpektrumHome.cz@SD" site_id="Spektrum+Home">Spektrum Home</channel>
-  <channel site="horizon.tv" lang="cs" xmltv_id="SpektrumHome.hu" site_id="10061">Spektrum home HD</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="SpektrumHome.hu@SD" site_id="10061">Spektrum home HD</channel>
   <channel site="programetv.ro" lang="ro" xmltv_id="SperantaTV.ro@SD" site_id="speranta-tv">Speranta TV</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="SpikeOutdoors.us@SD" site_id="PlutoTV/us#5c393cad2de254456f7ef8c2">Spike Outdoors</channel>
@@ -116,11 +127,9 @@
   <channel site="horizon.tv" lang="sk" xmltv_id="Sport1.cz@HD" site_id="10074">Sport 1 HD</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="Sport1.cz@SD" site_id="10074">Sport 1 HD</channel>
   <channel site="programtv.onet.pl" lang="de" xmltv_id="Sport1.de@SD" site_id="sport-1-362">Sport 1</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Sport1.hu" site_id="Sport1+%28hu%29">Sport1 (hu)</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Sport1.hu@SD" site_id="Sport1+%28hu%29">Sport1 (hu)</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="Sport2.cz@HD" site_id="10075">Sport 2 HD</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="Sport2.cz@SD" site_id="10075">Sport 2 HD</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Sport2.hu" site_id="Sport2+%28hu%29">Sport2 (hu)</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Sport2.hu@SD" site_id="Sport2+%28hu%29">Sport2 (hu)</channel>
   <channel site="programetv.ro" lang="ro" xmltv_id="SportExtra.ro@SD" site_id="sport-extra">Sport Extra</channel>
   <channel site="guida.tv" lang="it" xmltv_id="Sportitalia.it" site_id="83807384/sport-italia">Sport Italia</channel>
@@ -130,6 +139,8 @@
   <channel site="mi.tv" lang="es" xmltv_id="StarAction.us@SD" site_id="co#fox-action">Star Action</channel>
   <channel site="tv.dir.bg" lang="bg" xmltv_id="StarChannel.bg@SD" site_id="69">STAR Channel (f.k.a. FOX)</channel>
   <channel site="mi.tv" lang="es" xmltv_id="StarChannel.cl@SD" site_id="cl#fox">Star Channel</channel>
+  <channel site="movistarplus.es" lang="es" xmltv_id="StarChannel.es@SD" site_id="FOXGE">STAR Channel</channel>
+  <channel site="directv.com.uy" lang="es" xmltv_id="StarChannelLatinAmerica.us@Panregional" site_id="204#STAR">STAR Channel</channel>
   <channel site="directv.com.uy" lang="es" xmltv_id="StarChannelLatinAmerica.us@South" site_id="204#STAR">STAR Channel</channel>
   <channel site="tv.mail.ru" lang="ru" xmltv_id="StarCinema.ru@SD" site_id="2702">Star Cinema</channel>
   <channel site="tv.dir.bg" lang="bg" xmltv_id="StarCrime.bg@SD" site_id="3">STAR Crime (f.k.a FOX Crime)</channel>
@@ -140,16 +151,20 @@
   <channel site="airtelxstream.in" lang="en" xmltv_id="StarMaaMovies.in@HD" site_id="LIVETV_LIVETVCHANNEL_STAR_MAA_MOVIES_HD">Star Maa Movies HD</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="StarPravah.in@HD" site_id="LIVETV_LIVETVCHANNEL_STAR_PRAVAH_HD">Star Pravah HD</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="StarSportsKhel.in@SD" site_id="LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL">STAR SPORTS KHEL</channel>
+  <channel site="zuragt.mn" lang="mn" xmltv_id="StarTV.mn" site_id="star-tv">Star TV</channel>
   <channel site="digiturk.com.tr" lang="tr" xmltv_id="StarTV.tr@SD" site_id="406">STAR TV</channel>
   <channel site="i.mjh.nz" lang="pt" xmltv_id="StarTrek.us@BR" site_id="PlutoTV/br#5f99ac4fded33000078f29ab">Pluto TV Star Trek</channel>
   <channel site="i.mjh.nz" lang="es" xmltv_id="StarTrek.us@LatAm" site_id="PlutoTV/ar#5ec5761aabe4690007f6e047">Pluto TV Star Trek</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="StarTrek.us@US" site_id="PlutoTV/us#5efbd39f8c4ce900075d7698">Star Trek</channel>
   <channel site="starhubtvplus.com" lang="zh" xmltv_id="StarVijay.in@UK" site_id="c7fec37a-8cbe-4b56-84e2-1428c82910a4">Vijay TV</channel>
   <channel site="bein.com" lang="en" xmltv_id="StarWorldMiddleEast.ae@SD" site_id="entertainment#16">16</channel>
-  <channel site="m.tv.sms.cz" lang="en" xmltv_id="StarsTV.pl@SD" site_id="Stars+TV">Stars TV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="Starz.us@East" site_id="us#69023900/starz-hd-east">STARZ HD (East)</channel>
   <channel site="ontvtonight.com" lang="en" xmltv_id="Starz.us@West" site_id="us#69023903/starz-hd-west">STARZ HD (West)</channel>
   <channel site="ontvtonight.com" lang="en" xmltv_id="StarzComedy.us@East" site_id="us#69023898/starz-comedy-east">Starz Comedy (East)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="StarzEdge.us@East" site_id="us#69023464/starz-edge-east">Starz Edge (East)</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="StarzEncore.us@East" site_id="us#69024152/starz-encore-hd-east">STARZ ENCORE HD (East)</channel>
   <channel site="tvguide.com" lang="en" xmltv_id="StarzKidsFamily.us@East" site_id="9200006977">STARZ Kids &amp;amp; Family</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="StingrayAlternative.ca@SD" site_id="Plex/au#697140a85d851f5e69414688-62efbb8652f7d73061eec498">Alternative</channel>
   <channel site="distro.tv" lang="en" xmltv_id="StingrayClassicRock.ca@SD" site_id="35976">Stingray Classic Rock</channel>
   <channel site="distro.tv" lang="en" xmltv_id="StingrayClassica.ca@SD" site_id="35970">Stingray Classica</channel>
   <channel site="distro.tv" lang="en" xmltv_id="StingrayDJAZZ.ca@SD" site_id="35971">Stingray DJAZZ</channel>
@@ -164,7 +179,6 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="StingrayNothinBut90s.ca@SD" site_id="Plex/au#697140a85d851f5e69414688-62f13eeded056a1db9ef3d54">Nothin&amp;apos; But 90s</channel>
   <channel site="distro.tv" lang="en" xmltv_id="StingrayPopAdult.ca@SD" site_id="35975">Stingray Pop Adult</channel>
   <channel site="distro.tv" lang="en" xmltv_id="StingrayRememberthe80s.ca@SD" site_id="35981">Stingray Remember the 80s</channel>
-  <channel site="distro.tv" lang="en" xmltv_id="StingrayRockAlternative.ca@SD" site_id="35974">Stingray Rock Alternative</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="StingrayRomanceLatino.ca@SD" site_id="19049">Stingray Romance Latino</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="StingraySmoothJazz.ca@SD" site_id="Plex/au#697140a85d851f5e69414688-62ee784852f7d73061eec493">Smooth Jazz</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="StingraySoulStorm.ca@SD" site_id="Plex/au#697140a85d851f5e69414688-61aaa17a784a2161d3caf801">Stingray Soul Storm</channel>
@@ -172,10 +186,8 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="StingrayTodaysKPop.ca@SD" site_id="Plex/au#697140a85d851f5e69414688-62ee6eae271f393d2d9f7096">Today&amp;apos;s K-Pop</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="StingrayTodaysLatinPop.ca@SD" site_id="68639">Stingray Exitos del Momento</channel>
   <channel site="tv.mail.ru" lang="ru" xmltv_id="StingrayiConcerts.ca@HD" site_id="2893">Stingray iConcerts HD</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="StopklatkaTV.pl@SD" site_id="Stopklatka+TV">Stopklatka TV</channel>
   <channel site="plex.tv" lang="it" xmltv_id="StorieCriminali.es@IT" site_id="6720013129bcfe7b69d4fef9">Storie Criminali</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="StoriesbyAMC.us@SD" site_id="Roku/all#f6ddb474d9cd5ac88f5d1e85186b9cb9">Stories by AMC</channel>
-  <channel site="horizon.tv" lang="hu" xmltv_id="Story4.hu" site_id="10158">Story 4</channel>
   <channel site="horizon.tv" lang="hu" xmltv_id="Story4.hu@Czechia" site_id="10158">Story 4</channel>
   <channel site="horizon.tv" lang="hu" xmltv_id="Story4.hu@SD" site_id="10158">Story 4</channel>
   <channel site="webtv.delta.nl" lang="nl" xmltv_id="StreekTV.nl@SD" site_id="3090">Streek TV De Wolden</channel>
@@ -186,18 +198,17 @@
   <channel site="webtv.delta.nl" lang="nl" xmltv_id="StudioRheden.nl@SD" site_id="10052">Studio Rheden TV</channel>
   <channel site="mncvision.id" lang="en" xmltv_id="StudioUniversalLatinAmerica.us@Brazil" site_id="26">Studio Universal</channel>
   <channel site="mncvision.id" lang="en" xmltv_id="StudioUniversalLatinAmerica.us@Colombia" site_id="26">Studio Universal</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@Panregional" site_id="studio_universal_panregional">Canal Studio Universal (Panregional)</channel>
   <channel site="directv.com.uy" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@South" site_id="508#STUN">Studio Universal</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Subbota.ru@SD" site_id="super">Суббота!</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SubhavaarthaTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_SUBHAVAARTHA">Subhavaartha</channel>
   <channel site="tataplay.com" lang="en" xmltv_id="SubinTV.in@SD" site_id="1385">SUBIN TV</channel>
-  <channel site="sat.tv" lang="ar" xmltv_id="SudanTV.sd@SD" site_id="1#38#السودان تي في">السودان تي في</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="SudarshanNews.in@SD" site_id="LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS">Sudarshan News</channel>
   <channel site="zuragt.mn" lang="mn" xmltv_id="SuldTV.mn" site_id="suld_tv_mongolia">Сүлд ТВ</channel>
   <channel site="cableplus.com.uy" lang="es" xmltv_id="SunChannel.ve@SD" site_id="2257">SUN CHANNEL HD</channel>
   <channel site="dishtv.in" lang="en" xmltv_id="SunGemini.in@SD" site_id="143078">Sun Gemini</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="SundanceTV.pl@SD" site_id="sundance-channel-237">Sundance TV</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="SundanceTV.us@East" site_id="9233001687">Sundance TV</channel>
   <channel site="guida.tv" lang="it" xmltv_id="Super.it@SD" site_id="73838580/super">Super!</channel>
-  <channel site="epg.iptvx.one" lang="ru" xmltv_id="SuperPolsat.pl@SD" site_id="super-polsat">Super Polsat</channel>
   <channel site="i.mjh.nz" lang="it" xmltv_id="SuperPop.us@Italy" site_id="PlutoTV/it#6093f7b5bb49b90007cecaad">Super! Pop</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="SuperSimpleSongs.us@SD" site_id="Roku/all#9aff620ece2457a3a7572886ecae0495">Super Simple Songs</channel>
   <channel site="i.mjh.nz" lang="it" xmltv_id="SuperSpongeBob.us@Italy" site_id="PlutoTV/it#6093f9281db477000759fce0">Super! SpongeBob</channel>
@@ -212,6 +223,7 @@
   <channel site="tataplay.com" lang="en" xmltv_id="SwadeshNews.in@SD" site_id="1274">Swadesh News</channel>
   <channel site="tataplay.com" lang="en" xmltv_id="SwarajExpressSMBC.in@SD" site_id="577">Swaraj Express SMBC</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="SwerveSports.us@SD" site_id="PlutoTV/us#683df56f5195c2a60a3f5559">Swerve Women’s Sports</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Syfy.es@SD" site_id="syfy_espana">Canal Syfy (España)</channel>
   <channel site="ipko.tv" lang="sq" xmltv_id="Syri.al@SD" site_id="syri-tv">Syri TV</channel>
   <channel site="tv.sfr.fr" lang="fr" xmltv_id="SyriaTV.sy@SD" site_id="4141">Syria TV</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="T18.fr@HD" site_id="4139">T18</channel>
@@ -222,13 +234,12 @@
   <channel site="teliatv.ee" lang="ru" xmltv_id="TBNBaltia.ee@SD" site_id="ru#261">TBN Baltia</channel>
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="TBNPolska.pl@SD" site_id="tbn-polska-598">TBN Polska</channel>
   <channel site="freeview.co.uk" lang="en" xmltv_id="TBNUK.uk@SD" site_id="64257#20160">TBN UK</channel>
-  <channel site="ontvtonight.com" lang="en" xmltv_id="TBS.us@East" site_id="us#69046986/tbs-superstation-east">TBS Superstation (East)</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="TBS.us@West" site_id="tbs--pacific-hd/6231">TBS - Pacific HD</channel>
-  <channel site="tcm.com" lang="en" xmltv_id="TCM.us@East" site_id="tcm">TCM</channel>
   <channel site="tcm.com" lang="en" xmltv_id="TCM.us@West" site_id="tcm-west">TCM West</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TCMLatinAmerica.us@Chile" site_id="tcm_panregional">Canal TCM (Panregional)</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TCMLatinAmerica.us@Panregional" site_id="tcm_panregional">Canal TCM (Panregional)</channel>
   <channel site="mi.tv" lang="es" xmltv_id="TCMLatinAmerica.us@South" site_id="ar#tcm">TCM</channel>
+  <channel site="galamtv.kz" lang="kk" xmltv_id="TDK42.kz@SD" site_id="57bb6e7c4e2e6775aedaa772">ТДК 42</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TED.us@SD" site_id="Plex/au#697140a85d851f5e69414688-62ab5aabbb869dd0df6a3487">TED</channel>
   <channel site="canalplus.com" lang="fr" xmltv_id="TF1.fr@SD" site_id="#312">TF1</channel>
   <channel site="canalplus.com" lang="fr" xmltv_id="TF1SeriesFilms.fr@SD" site_id="#526">TF1 SERIES FILMS</channel>
@@ -241,7 +252,9 @@
   <channel site="freeview.co.uk" lang="en" xmltv_id="TJC.uk@SD" site_id="64257#15592">TJC</channel>
   <channel site="musor.tv" lang="hu" xmltv_id="TLC.hu@SD" site_id="TLC">TLC (HD)</channel>
   <channel site="programetv.ro" lang="ro" xmltv_id="TLC.ro@SD" site_id="tlc">TLC</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="TLC.us@East" site_id="9233004112">TLC</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TLCLatinAmerica.us@Brazil" site_id="TRV">TLC</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="TLCLatinAmerica.us@Mexico" site_id="tlc_mexico">Canal TLC (México)</channel>
   <channel site="melita.com" lang="en" xmltv_id="TLCLatinAmerica.us@Panregional" site_id="a81f5b50-a9d0-488a-bd11-0c4eb83b3b54">TLC</channel>
   <channel site="tvhebdo.com" lang="fr" xmltv_id="TLN.ca@KQSL" site_id="lat/TLAT">TLAT</channel>
   <channel site="epg.tmacaraibes.com" lang="fr" xmltv_id="TMA.gp@SD" site_id="TMA.gp@SD">TMA</channel>
@@ -250,16 +263,16 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="TMZ.us@SD" site_id="Plex/us#5e20b730f2f8d5003d739db7-63e2ca44203bafbef831a152">TMZ</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TNAWrestlingChannel.pl" site_id="Roku/all#6d8659091f745b8b864f438f06c56fae">TNA Wrestling Channel</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TNAWrestlingChannel.pl@SD" site_id="Roku/all#6d8659091f745b8b864f438f06c56fae">TNA Wrestling Channel</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="TNT.us@East" site_id="9233011830">TNT</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="TNT.us@West" site_id="tnt--pacific-feed/2252">TNT - Pacific Feed</channel>
   <channel site="reportv.com.ar" lang="es" xmltv_id="TNTLatinAmerica.us@Center" site_id="461">TNT</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TNTLatinAmerica.us@Colombia" site_id="tnt_mexico">Canal TNT (México)</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TNTLatinAmerica.us@Pacific" site_id="tnt_mexico">Canal TNT (México)</channel>
-  <channel site="mi.tv" lang="es" xmltv_id="TNTSports.ar@SD" site_id="ar#tnt-sports">TNT Sports</channel>
   <channel site="tv.mail.ru" lang="ru" xmltv_id="TNVTatarstan.ru@SD" site_id="1174">ТНВ</channel>
   <channel site="dishtv.in" lang="en" xmltv_id="TNews.in@SD" site_id="143919">T News</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TODAYAllDay.us@SD" site_id="Roku/all#97a1c32a9f1057cf974a920a4279a801">TODAY All Day</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TOPBarca.pl@SD" site_id="Roku/all#b3eb95a883bfcd7b458d9ec965cedb35">Top Barça</channel>
-  <channel site="digiturk.com.tr" lang="tr" xmltv_id="TRT1.tr@HD" site_id="19">TRT 1</channel>
+  <channel site="digiturk.com.tr" lang="tr" xmltv_id="TRT2.tr@SD" site_id="308">TRT 2</channel>
   <channel site="digiturk.com.tr" lang="tr" xmltv_id="TRTArabi.tr@SD" site_id="262">TRT ARABI</channel>
   <channel site="digiturk.com.tr" lang="tr" xmltv_id="TRTAvaz.tr@SD" site_id="244">TRT AVAZ</channel>
   <channel site="digiturk.com.tr" lang="tr" xmltv_id="TRTCocuk.tr@SD" site_id="243">TRT ÇOCUK</channel>
@@ -281,7 +294,6 @@
   <channel site="tv.dir.bg" lang="bg" xmltv_id="TV1.bg@SD" site_id="71">TV1 Bulgaria</channel>
   <channel site="dishtv.in" lang="en" xmltv_id="TV100.in@SD" site_id="173164">TV100</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TV2.dz@SD" site_id="90505">CANAL ALGERIE</channel>
-  <channel site="horizon.tv" lang="hu" xmltv_id="TV2.hu" site_id="10148">TV2</channel>
   <channel site="horizon.tv" lang="hu" xmltv_id="TV2.hu@SD" site_id="10148">TV2</channel>
   <channel site="content.astro.com.my" lang="ms" xmltv_id="TV2.my@SD" site_id="396">TV2 HD</channel>
   <channel site="guida.tv" lang="it" xmltv_id="TV2000.it@SD" site_id="73845048/tv-2000">TV 2000</channel>
@@ -291,12 +303,19 @@
   <channel site="musor.tv" lang="hu" xmltv_id="TV2Kids.hu@SD" site_id="TV2_KIDS">TV2 Kids</channel>
   <channel site="horizon.tv" lang="hu" xmltv_id="TV2Sef.hu@SD" site_id="10160">TV2Sef</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TV3CAT.es" site_id="90439">TV3 CATALUNYA</channel>
-  <channel site="horizon.tv" lang="hu" xmltv_id="TV4.hu" site_id="10150">TV4</channel>
   <channel site="horizon.tv" lang="hu" xmltv_id="TV4.hu@SD" site_id="10150">TV4</channel>
+  <channel site="telkussa.fi" lang="fi" xmltv_id="TV4.se@SD" site_id="26">TV4</channel>
   <channel site="dsmart.com.tr" lang="tr" xmltv_id="TV4.tr@SD" site_id="59dca577cfef0b4d80a47b7c">TV4</channel>
+  <channel site="turksatkablo.com.tr" lang="tr" xmltv_id="TV41.tr@SD" site_id="53502">TV41</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Fakta.se@SD" site_id="tv4-fakta">TV4 Fakta</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Film.se@SD" site_id="tv4-film">TV4 Film</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Guld.se@SD" site_id="tv4-guld">TV4 Guld</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Hockey.se@SD" site_id="tv4-hockey">TV4 Hockey</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Motor.se@SD" site_id="tv4-motor">TV4 Motor</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Sportkanalen.se@SD" site_id="tv4-sportkanalen">TV4 Sportkanalen</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="TV4Tennis.se@SD" site_id="tv4-tennis">TV4 Tennis</channel>
   <channel site="telkussa.fi" lang="fi" xmltv_id="TV5.fi" site_id="88">TV Viisi</channel>
   <channel site="zuragt.mn" lang="mn" xmltv_id="TV5.mn" site_id="tv5">TV5</channel>
-  <channel site="dishtv.in" lang="en" xmltv_id="TV5Kannada.in@SD" site_id="144024">TV5 Kannada</channel>
   <channel site="startimestv.com" lang="fr" xmltv_id="TV5MondeAfrica.fr@SD" site_id="381">TV5 MONDE</channel>
   <channel site="canalplus.com" lang="fr" xmltv_id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" site_id="#520">TV5 MONDE</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="TV5News.in@SD" site_id="LIVETV_LIVETVCHANNEL_TV5_TELUGU">TV5 Telugu</channel>
@@ -314,16 +333,15 @@
   <channel site="visionplus.id" lang="en" xmltv_id="TV9Nusantara.id@SD" site_id="00000000000000000028">TV 9</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="TV9Telugu.in" site_id="LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS">TV9 Telugu News</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="TV9Telugu.in@SD" site_id="LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS">TV9 Telugu News</channel>
-  <channel site="web.magentatv.de" lang="de" xmltv_id="TVA.de@SD" site_id="171">TVA Ostbayern</channel>
   <channel site="mi.tv" lang="pt" xmltv_id="TVACritica.br@SD" site_id="br#tv-a-critica">TV A Crítica</channel>
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVASTA.pl@SD" site_id="tv-asta-495">TV ASTA</channel>
   <channel site="sky.com" lang="it" xmltv_id="TVAVicenza.it@SD" site_id="IT#984">TVA Vicenza</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="TVAgro.co@SD" site_id="gt#tv-agro">Tv Agro</channel>
   <channel site="ipko.tv" lang="sq" xmltv_id="TVArta.xk@SD" site_id="tv-arta">TV Arta</channel>
   <channel site="tv.mail.ru" lang="ru" xmltv_id="TVBRICSRussian.ru@SD" site_id="2411">TV BRICS</channel>
   <channel site="mytvsuper.com" lang="zh" xmltv_id="TVBSAsia.tw@SD" site_id="CTS1">無線衛星亞洲台</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="TVBarrandov.cz@SD" site_id="10032">Barrandov TV HD</channel>
   <channel site="canalplus.com" lang="fr" xmltv_id="TVBreizh.fr@SD" site_id="#586">TV BREIZH</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVC.pl@SD" site_id="TVC">TVC</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVCGMNE.me@HD" site_id="TVCG+SAT">TVCG SAT</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TVCamara.br@SD" site_id="CAM">TV Câmara</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TVCancaoNova.br@SD" site_id="CNV">Canção Nova</channel>
@@ -358,9 +376,9 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="TVLandSitcoms.us@SD" site_id="Roku/all#e287c5c667c39fa5025b362a93ea09b1">TV Land Sitcoms</channel>
   <channel site="teleboy.ch" lang="fr" xmltv_id="TVM3.ch" site_id="385">TVM3</channel>
   <channel site="meo.pt" lang="pt" xmltv_id="TVMaanaim.br@SD" site_id="MAANAIM">TV Maanaim</channel>
-  <channel site="sky.com" lang="de" xmltv_id="TVMainfranken.de@SD" site_id="DE#4606">Mainfranken</channel>
-  <channel site="gatotv.com" lang="es" xmltv_id="TVMax.pa@SD" site_id="tvmax">Canal 9 de Panamá (TVMax)</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TVMonaco.mc@SD" site_id="3786">TVMONACO</channel>
+  <channel site="visionplus.id" lang="en" xmltv_id="TVMu.id@SD" site_id="00000000000000000030">TV MU</channel>
+  <channel site="cableplus.com.uy" lang="es" xmltv_id="TVN.cl@SD" site_id="39">TVN CHILE</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVN.pl@SD" site_id="TVN">TVN</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVN24.pl@SD" site_id="TVN24">TVN24</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVN7.pl@SD" site_id="TVN7">TVN7</channel>
@@ -368,20 +386,16 @@
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVNStyle.pl@SD" site_id="tvn-style-472">TVN Style</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVNTurbo.pl@SD" site_id="TVN+Turbo">TVN Turbo</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="TVNoe.cz@SD" site_id="10035">Noe TV HD</channel>
-  <channel site="web.magentatv.de" lang="de" xmltv_id="TVOberfranken.de@SD" site_id="170">TV Oberfranken</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVOkazje.pl@SD" site_id="tvo-600">TV Okazje</channel>
+  <channel site="tv24.se" lang="no" xmltv_id="TVNorge.no@SD" site_id="tvnorge">TVNorge</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVP1.pl@SD" site_id="TVP1">TVP1</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPInfo.pl@SD" site_id="tvp-info">TVP Info</channel>
-  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPKultura.pl" site_id="tvp-kultura">TVP Kultura</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="TVPPolonia.pl" site_id="19134">TVP Polonia</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="TVPPolonia.pl@SD" site_id="19134">TVP Polonia</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPRozrywka.pl@SD" site_id="tvp-rozrywka">TVP Rozrywka</channel>
-  <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPSeriale.pl" site_id="tvp-seriale">TVP Seriale</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPSport.pl@SD" site_id="tvp-sport">TVP Sport</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="TVPWorld.pl@SD" site_id="tvp-world">TVP World</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TVPanorama.sk@SD" site_id="90528">PANORAMA DRAMA</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="TVPaprika.cz@SD" site_id="10063">TV Paprika HD</channel>
-  <channel site="horizon.tv" lang="hu" xmltv_id="TVPaprika.hu" site_id="10151">TV Paprika HU</channel>
   <channel site="horizon.tv" lang="hu" xmltv_id="TVPaprika.hu@SD" site_id="10151">TV Paprika HU</channel>
   <channel site="programetv.ro" lang="ro" xmltv_id="TVPaprika.ro@SD" site_id="tv-paprika">TV Paprika</channel>
   <channel site="mi.tv" lang="pt" xmltv_id="TVParanaTurismo.br@SD" site_id="br#e-parana-hd">E-Paraná HD</channel>
@@ -436,11 +450,8 @@
   <channel site="programetv.ro" lang="ro" xmltv_id="TVRTarguMures.ro@SD" site_id="tvr-targu-mures">TVR Târgu Mureș</channel>
   <channel site="programetv.ro" lang="ro" xmltv_id="TVRTimisoara.ro@SD" site_id="tvr-timisoara">TVR Timișoara</channel>
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="TVRegionalnaLubin.pl@SD" site_id="tv-regionalna-lubin-166">TV Regionalna Lubin</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVRepublika.pl@SD" site_id="Telewizja+Republika">Telewizja Republika</channel>
-  <channel site="tvprofil.com" lang="bg" xmltv_id="TVRodina.bg@SD" site_id="bg/tv-programa#tv-rodina-bg">Родина</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="TVRomana.sk@SD" site_id="10184">TV Romana HD</channel>
   <channel site="horizon.tv" lang="sk" xmltv_id="TVRuzinov.sk@SD" site_id="10039">TV Ruzinov HD</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="TVS.pl@SD" site_id="TVS">TVS</channel>
   <channel site="watchyour.tv" lang="en" xmltv_id="TVSBoxing.us@SD" site_id="786">TVS Boxing Network</channel>
   <channel site="watchyour.tv" lang="en" xmltv_id="TVSCipherNetwork.us@SD" site_id="843">TVS Cipher Network</channel>
   <channel site="watchyour.tv" lang="en" xmltv_id="TVSClassicMovies.us@SD" site_id="820">TVS Classic Movies</channel>
@@ -475,6 +486,7 @@
   <channel site="telkussa.fi" lang="fi" xmltv_id="TaivasTV7.fi@SD" site_id="65">TV7</channel>
   <channel site="sky.com" lang="en" xmltv_id="TakbeerTV.uk@SD" site_id="GB#4408">Takbeer TV</channel>
   <channel site="freeview.co.uk" lang="en" xmltv_id="TalkTV.uk@SD" site_id="64257#16406">Talk</channel>
+  <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TamazightTV.ma@SD" site_id="90499">TAMAZIGHT TV</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="TamilJanam.in@SD" site_id="LIVETV_LIVETVCHANNEL_TAMIL_JANAM">TAMIL JANAM</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Tamyr.ru@SD" site_id="tamyr">Тамыр</channel>
   <channel site="shahid.mbc.net" lang="en" xmltv_id="Tarab.sa@SD" site_id="49922763510387">Tarab</channel>
@@ -489,16 +501,16 @@
   <channel site="nzxmltv.com" lang="en" xmltv_id="TeReo.nz@SD" site_id="sky/guide#82">Te Reo</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TebeoTV.fr@SD" site_id="90353">TEBEO</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TeenMom.us@SD" site_id="Roku/all#dfb455b2d34724456821fe18f2b6b284">Teen Mom</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TeenNick.pl@SD" site_id="teennick">TeenNick</channel>
-  <channel site="digiturk.com.tr" lang="tr" xmltv_id="Tele1.tr@SD" site_id="525">TELE 1</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="Tele5.pl@SD" site_id="tele-5-352">Tele 5</channel>
+  <channel site="siba.com.co" lang="es" xmltv_id="TeleAmiga.co@SD" site_id="579">TELEAMIGA</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="TeleDom.ru@SD" site_id="teledom">Теледом</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TeleFormula.mx@SD" site_id="teleformula">Canal Telefórmula</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="TeleHit.mx@SD" site_id="34394">TeleHit</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="TeleMaroc.ma@SD" site_id="3380">Télé Maroc</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TeleNostalgia.co@SD" site_id="telenostalgia">Canal Telenostalgia</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="TeleOnce.pr@HD" site_id="12569">TeleOnce (San Juan, PR)</channel>
   <channel site="teleboy.ch" lang="it" xmltv_id="TeleTicino.ch" site_id="300">TeleTicino</channel>
   <channel site="teleboy.ch" lang="it" xmltv_id="TeleTicino.ch@SD" site_id="300">TeleTicino</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="TeleVid.co@SD" site_id="co#televid-hd">Tele Vid HD</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Teleamazonas.ec@Quito" site_id="teleamazonas">Canal Teleamazonas</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Teleantioquia.co@SD" site_id="teleantioquia">Canal Teleantioquia</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telecafe.co@SD" site_id="telecafe">Canal Telecafé</channel>
@@ -506,31 +518,33 @@
   <channel site="gatotv.com" lang="es" xmltv_id="Telecaribe.co@SD" site_id="telecaribe">Canal Telecaribe</channel>
   <channel site="mi.tv" lang="es" xmltv_id="Teleceiba.hn@SD" site_id="hn#teleceiba">Teleceiba</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telecentro.do@SD" site_id="13_de_republica_dominicana_telecentro">Canal Telecentro (13 de República Dominicana)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telecinco.es@SD" site_id="telecinco">Canal Telecinco</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TelecineAction.br@SD" site_id="TC2">Telecine Action</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TelecineCult.br@SD" site_id="TC5">Telecine Cult</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TelecineFun.br@SD" site_id="TC6">Telecine Fun</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TelecinePremium.br@SD" site_id="TC1">Telecine Premium</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="TelecineTouch.br@SD" site_id="TC3">Telecine Touch</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Teledeporte.es@SD" site_id="teledeporte">Canal Teledeporte</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telefe.ar@SD" site_id="telefe_argentina">Canal Telefé (Argentina)</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TelefeInternacional.ar@SD" site_id="telefe_internacional">Canal Telefe Internacional</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telefuturo.py@SD" site_id="telefuturo">Canal Telefuturo</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Teleislas.co@SD" site_id="7_de_puerto_rico_teleisla">Canal 7 de Puerto Rico (teleisla)</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telemadrid.es@HD" site_id="telemadrid">Canal TeleMadrid</channel>
   <channel site="movistarplus.es" lang="es" xmltv_id="TelemadridINT.es@SD" site_id="TELMIN">Telemadrid Int.</channel>
   <channel site="mi.tv" lang="es" xmltv_id="Telemax.ar@SD" site_id="ar#telemax">Telemax</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telemicro.do@HD" site_id="5_de_republica_dominicana_telemicro">Canal 5 de República Dominicana (Telemicro)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="Telemicro.do@SD" site_id="5_de_republica_dominicana_telemicro">Canal 5 de República Dominicana (Telemicro)</channel>
   <channel site="mi.tv" lang="es" xmltv_id="TelemicroInternacional.do@SD" site_id="gt#telemicro">Telemicro</channel>
   <channel site="mi.tv" lang="es" xmltv_id="TelemundoInternacional.us@CentralAmerica" site_id="ar#telemundo">Telemundo Internacional</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="TelemundoInternacional.us@South" site_id="telemundo_mexico">Canal Telemundo (México)</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TelemundoTelenovelasClasicas.us@SD" site_id="PlutoTV/us#5cf96cc422df39f1a338d165">Telemundo telenovelas clásicas</channel>
   <channel site="tv.blue.ch" lang="it" xmltv_id="Telenova.it@SD" site_id="593">Telenova</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telepacifico.co@SD" site_id="telepacifico">Canal Telepacífico</channel>
-  <channel site="pickx.be" lang="fr" xmltv_id="Telesambre.be@SD" site_id="UID0117">Télé Sambre</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Telesistema11.do@SD" site_id="telesistema_11">Canal Telesistema 11 (República Dominicana)</channel>
   <channel site="anteltv.com.uy" lang="es" xmltv_id="Telesur.ve@English" site_id="2s68c">Telesur</channel>
   <channel site="anteltv.com.uy" lang="es" xmltv_id="Telesur.ve@EnglishHD" site_id="2s68c">Telesur</channel>
   <channel site="anteltv.com.uy" lang="es" xmltv_id="Telesur.ve@HD" site_id="2s68c">Telesur</channel>
   <channel site="anteltv.com.uy" lang="es" xmltv_id="Telesur.ve@SD" site_id="2s68c">Telesur</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TeletoonPlus.pl@HD" site_id="teletoon-232">teleTOON+</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="Teletubbies.uk@SD" site_id="Roku/all#a673e94f2e565b3ab01168183745a6c6">Teletubbies</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Teleunion.do@SD" site_id="teleunion_republica_dominicana">Canal Teleunion (República Dominicana)</channel>
   <channel site="mi.tv" lang="es" xmltv_id="Televen.ve" site_id="gt#televen">Televen</channel>
@@ -572,18 +586,19 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheJudgeJudyChannel.us@CA" site_id="Roku/all#e0c3a43132e99f2188f63d4b3d95b9ac">The Judge Judy Channel</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheJudgeJudyChannel.us@SD" site_id="Roku/all#e0c3a43132e99f2188f63d4b3d95b9ac">The Judge Judy Channel</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheLoveBoat.us@SD" site_id="PlutoTV/us#5f7794a788d29000079d2f07">The Love Boat</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="TheMovieChannel.us@East" site_id="9233015305">The Movie</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="TheNest.us@SD" site_id="the-nest/14118">The Nest</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheNewDetectives.us@CA" site_id="PlutoTV/us#5aea40b35126c2157123aa64">The New Detectives</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheNewDetectives.us@LatAm" site_id="PlutoTV/us#5aea40b35126c2157123aa64">The New Detectives</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheNewDetectives.us@US" site_id="PlutoTV/us#5aea40b35126c2157123aa64">The New Detectives</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Australia" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Australia" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
   <channel site="i.mjh.nz" lang="pt" xmltv_id="ThePetCollective.us@Brazil" site_id="PlutoTV/br#5f515ebac01c0f00080e8439">The Pet Collective</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@India" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Italy" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Mexico" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Poland" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Spain" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Sweden" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@India" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Italy" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Mexico" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Poland" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Spain" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@Sweden" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@UK" site_id="Plex/au#697140a85d851f5e69414688-5f170d61b898490041b49369">The Pet Collective</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ThePetCollective.us@US" site_id="Roku/all#69791edb54d953268aa8933e2cb29a32">Pet Collective</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ThePriceIsRight.us@CA" site_id="Roku/all#57716baa323e2fb356d638f04e5b277e">The Price Is Right</channel>
@@ -597,11 +612,13 @@
   <channel site="tvguide.com" lang="en" xmltv_id="TheWeatherChannel.us@SD" site_id="9233013815">The Weather</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TheWeatherNetwork.ca@SD" site_id="Plex/ca#647f8d22a2fc3fadb4721685-687e844aaea985ecb41312f3">The Weather Network</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="TheWordNetwork.us@SD" site_id="21781">The Word Network</channel>
+  <channel site="elcinema.com" lang="en" xmltv_id="ThikrayatTV.sa" site_id="1366">Thikrayat Tv</channel>
   <channel site="elcinema.com" lang="en" xmltv_id="ThikrayatTV.sa@SD" site_id="1366">Thikrayat Tv</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ThisOldHouse.us@SD" site_id="Roku/all#7e9fe2b4c7ba5869af6d60adbf4b7c86">This Old House</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ThreesCompany.us@CA" site_id="PlutoTV/us#5ef3977e5d773400077de284">Three&amp;apos;s Company</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="ThreesCompany.us@SD" site_id="PlutoTV/us#5ef3977e5d773400077de284">Three&amp;apos;s Company</channel>
   <channel site="tv.post.lu" lang="en" xmltv_id="TimelessDiziChannel.ro@SD" site_id="e03f1b60-a92f-11e9-bccd-adfabb07232d">DIZI</channel>
+  <channel site="tataplay.com" lang="en" xmltv_id="TimesNowNavbharat.in@HD" site_id="932">Times Now Navbharat HD</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="TimesNowNavbharat.in@SD" site_id="LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT">NAVBHARAT</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="TinyHouseNation.us@SD" site_id="Roku/all#6f6a43405187540486e726fdb22bb600">Tiny House Nation</channel>
   <channel site="freeview.co.uk" lang="en" xmltv_id="TinyPop.uk@SD" site_id="64257#16280">Tiny Pop</channel>
@@ -611,7 +628,6 @@
   <channel site="i.mjh.nz" lang="es" xmltv_id="TodoNovelas.es@SD" site_id="Plex/es#643054b1fc3be59477853717-6490e59918a55242eea95995">Todo Novelas</channel>
   <channel site="i.mjh.nz" lang="pt" xmltv_id="Tokusato.us@Brazil" site_id="PlutoTV/br#5ff609de50ab210008025c1b">Tokusato</channel>
   <channel site="tv.mail.ru" lang="ru" xmltv_id="Tonus.ru@SD" site_id="761">Тонус</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="ToonGoggles.us@SD" site_id="SamsungTVPlus/us#USBB1900004J9">Toon Goggles</channel>
   <channel site="toonamiaftermath.com" lang="en" xmltv_id="ToonamiAftermath.us@East" site_id="Toonami Aftermath EST">Toonami Aftermath East</channel>
   <channel site="toonamiaftermath.com" lang="en" xmltv_id="ToonamiAftermath.us@West" site_id="Toonami Aftermath EST+180">Toonami Aftermath West</channel>
   <channel site="cableplus.com.uy" lang="es" xmltv_id="Tooncast.us@Brazil" site_id="880">TOONCAST</channel>
@@ -646,7 +662,6 @@
   <channel site="dstv.com" lang="en" xmltv_id="TraceUrban.fr@SouthernAfrica" site_id="zaf#325">TRACE URBAN HD</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="TraceVanillaIslands.fr@SD" site_id="2977">TRACE VANILLA</channel>
   <channel site="watch.whaletvplus.com" lang="en" xmltv_id="Trailers.es@UK" site_id="999420644834214632">Trailers (EN)</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="TravelChannel.pl@SD" site_id="travel-channel-201">Travel Channel</channel>
   <channel site="programetv.ro" lang="ro" xmltv_id="TravelMix.ro@SD" site_id="travel-mix">Travel Mix</channel>
   <channel site="tvprofil.com" lang="bg" xmltv_id="TravelTV.bg@SD" site_id="bg/tv-programa#travel-tv-bg">Travel TV BG</channel>
   <channel site="starhubtvplus.com" lang="zh" xmltv_id="Travelxp.in@4KCzechia" site_id="f2c840ad-38ec-46d1-9b7b-b4d534da3c88">Travelxp HD</channel>
@@ -689,11 +704,12 @@
   <channel site="sky.com" lang="it" xmltv_id="UniNettunoUniversityTV.it@SD" site_id="IT#823">Uninettuno</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Unicanal.py@SD" site_id="unicanal">Canal Unicanal</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="Unidentified.us@SD" site_id="SamsungTVPlus/us#USBB10000047W">Unidentified</channel>
-  <channel site="tv.sfr.fr" lang="fr" xmltv_id="UnionTV.py@SD" site_id="2376">Union TV</channel>
   <channel site="dishtv.in" lang="en" xmltv_id="UniqueTV.in@SD" site_id="158844">Unique TV</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="UniverTV.ru@SD" site_id="univer-tv">Univer TV</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="UniversalCinema.us@SD" site_id="universal_cinema">Canal Universal Cinema</channel>
   <channel site="siba.com.co" lang="es" xmltv_id="UniversalTVLatinAmerica.us@Colombia" site_id="598">UNIVERSAL CHANNEL</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="UniversalTVLatinAmerica.us@Mexico" site_id="universal_tv_mexico">Canal Universal TV (México)</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="UniversalTVLatinAmerica.us@Panregional" site_id="universal_tv_panregional">Canal Universal TV (Panregional)</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="Univision.us@East" site_id="univision--eastern-feed-hd/8136">Univision - Eastern Feed HD</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="Univision.us@KMEXDT" site_id="univision--eastern-feed-hd/8136">Univision - Eastern Feed HD</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="Univision.us@WLTVDT" site_id="univision--eastern-feed-hd/8136">Univision - Eastern Feed HD</channel>
@@ -706,14 +722,15 @@
   <channel site="mytelly.co.uk" lang="en" xmltv_id="UtsavBharat.uk@SD" site_id="1803/utsav-bharat">Utsav Bharat</channel>
   <channel site="mytelly.co.uk" lang="en" xmltv_id="UtsavPlus.uk@SD" site_id="678/utsav-plus">Utsav Plus</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="V6News.in@SD" site_id="LIVETV_LIVETVCHANNEL_V6_NEWS">V6 NEWS</channel>
+  <channel site="telkussa.fi" lang="fi" xmltv_id="VFilmHits.se@SD" site_id="114">V Film Hits</channel>
+  <channel site="telkussa.fi" lang="fi" xmltv_id="VFilmPremiere.se@SD" site_id="33">V Film Premiere</channel>
   <channel site="tvguide.com" lang="en" xmltv_id="VH1.us@East" site_id="9233000037">VH1</channel>
-  <channel site="i.mjh.nz" lang="en" xmltv_id="VICETV.us@SD" site_id="SamsungTVPlus/us#USBB1900006NY">VICE</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="VIVARussia.ru@SD" site_id="viva-rus">VIVA Russia</channel>
   <channel site="horizon.tv" lang="de" xmltv_id="VOX.de@SD" site_id="10170">VOX</channel>
-  <channel site="programtv.onet.pl" lang="pl" xmltv_id="VOXMusicTV.pl@SD" site_id="vox-music-tv-193">VOX Music TV</channel>
   <channel site="meo.pt" lang="pt" xmltv_id="VPlusTVI.pt@SD" site_id="VMAISTVI">V+ TVI</channel>
+  <channel site="tv.nu" lang="sv" xmltv_id="VSeries.se@SD" site_id="v-series">V Series</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="VSiN.us@SD" site_id="108970">VSiN</channel>
-  <channel site="tivie.id" lang="id" xmltv_id="VTV.id@SD" site_id="vtv">VTV</channel>
+  <channel site="gatotv.com" lang="es" xmltv_id="VTV.hn@SD" site_id="vtv_honduras_vica_tv">Canal VTV Honduras (Vica TV)</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="VTVNews.in@SD" site_id="LIVETV_LIVETVCHANNEL_VTV_GUJARATI">VTV Gujarati</channel>
   <channel site="cableplus.com.uy" lang="es" xmltv_id="VTVPlus.uy@SD" site_id="2368">VTV +</channel>
   <channel site="reportv.com.ar" lang="es" xmltv_id="ValeTV.ve@SD" site_id="3357">VALE TV</channel>
@@ -747,20 +764,16 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="VevoTrueSchoolHipHop.us@SD" site_id="PlutoTV/us#61d4c2817a823d00070ba53e">Vevo True School Hip-Hop</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="ViaX.cl@SD" site_id="via_x">Canal Vía X</channel>
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="Viasat2.hu@SD" site_id="Sony+Max">Sony Max</channel>
-  <channel site="musor.tv" lang="hu" xmltv_id="Viasat3.hu" site_id="VIASAT3">Viasat 3 (HD)</channel>
   <channel site="musor.tv" lang="hu" xmltv_id="Viasat3.hu@SD" site_id="VIASAT3">Viasat 3 (HD)</channel>
   <channel site="musor.tv" lang="hu" xmltv_id="Viasat6.hu@SD" site_id="VIASAT6">Viasat 6</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="ViasatExplore.cz@SD" site_id="10065">Viasat Explore HD</channel>
-  <channel site="musor.tv" lang="hu" xmltv_id="ViasatExplore.hu" site_id="VIASATEXP">Viasat Explore (HD)</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="ViasatHistory.cz@SD" site_id="10066">Viasat History HD</channel>
-  <channel site="musor.tv" lang="hu" xmltv_id="ViasatHistory.hu" site_id="VIASATHIST">Viasat History (HD)</channel>
   <channel site="horizon.tv" lang="cs" xmltv_id="ViasatNature.cz@SD" site_id="10067">Viasat Nature HD</channel>
   <channel site="entertainment.ie" lang="en" xmltv_id="VirginMediaFour.ie" site_id="virgin-media-four">Virgin Media Four</channel>
   <channel site="entertainment.ie" lang="en" xmltv_id="VirginMediaOne.ie" site_id="virgin-media-one">Virgin Media One</channel>
   <channel site="entertainment.ie" lang="en" xmltv_id="VirginMediaThree.ie" site_id="virgin-media-three">Virgin Media Three</channel>
   <channel site="entertainment.ie" lang="en" xmltv_id="VirginMediaTwo.ie" site_id="virgin-media-two">Virgin Media Two</channel>
   <channel site="guidatv.sky.it" lang="it" xmltv_id="VirginRadioTV.it" site_id="DTH#11344">Virgin Radio</channel>
-  <channel site="airtelxstream.in" lang="en" xmltv_id="VissaTV.in@SD" site_id="LIVETV_LIVETVCHANNEL_VISSA_TV">Vissa TV</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="VistaarNews.in@SD" site_id="LIVETV_LIVETVCHANNEL_VISTAAR_NEWS">Vistaar News</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Vitebsk.by@SD" site_id="vitebsk">Витебск</channel>
   <channel site="tv.dir.bg" lang="bg" xmltv_id="VivacomArena.bg@SD" site_id="44">Vivacom Arena (Виваком Арена)</channel>
@@ -770,6 +783,7 @@
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Volga.ru@SD" site_id="volga">Волга</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Volgograd24.ru@SD" site_id="volgograd-24">Волгоград 24</channel>
   <channel site="sky.com" lang="de" xmltv_id="VolksmusikTV.de@SD" site_id="DE#3018">Volksmusik.TV</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="Volver.ar@SD" site_id="ar#volver">Volver</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="VosgesTV.fr@SD" site_id="90350">VOSGES TV</channel>
   <channel site="i.mjh.nz" lang="fr" xmltv_id="VoyagesSaveurs.es@FR" site_id="Plex/fr#6430aa45fc3be5947780904e-671ff50c922f0674c9398afb">Voyages &amp;amp;amp; Saveurs</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Vremya.ru@SD" site_id="vremia">Время</channel>
@@ -779,10 +793,14 @@
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="WDR1Live.de@SD" site_id="einslive-427">EinsLive</channel>
   <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Aachen" site_id="DE#8333">WDR HD Aachen</channel>
   <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Bielefeld" site_id="DE#8334">WDR HD Bielefeld</channel>
+  <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Bonn" site_id="DE#8335">WDR HD Bonn</channel>
   <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Dortmund" site_id="DE#8336">WDR HD Dortmund</channel>
+  <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Duisburg" site_id="DE#8337">WDR HD Duisburg</channel>
   <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Dusseldorf" site_id="DE#8338">WDR HD Düsseldorf</channel>
+  <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Essen" site_id="DE#8339">WDR HD Essen</channel>
   <channel site="ziggogo.tv" lang="en" xmltv_id="WDRFernsehen.de@Koln" site_id="NL_000036_019465">WDR</channel>
   <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Munster" site_id="DE#8340">WDR HD Münster</channel>
+  <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Siegen" site_id="DE#8341">WDR HD Siegen</channel>
   <channel site="sky.com" lang="de" xmltv_id="WDRFernsehen.de@Wuppertal" site_id="DE#8342">WDR HD Wuppertal</channel>
   <channel site="horizon.tv" lang="de" xmltv_id="WELT.de@SD" site_id="10164">WELT</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="WFTSTV321.us@HD" site_id="abc-wfts-tampa-bay-fl-hd/5719">ABC (WFTS) Tampa Bay, FL HD</channel>
@@ -793,10 +811,11 @@
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="WPolscePL.pl@SD" site_id="wpolsce-pl-635">wPolsce.pl</channel>
   <channel site="nostv.pt" lang="en" xmltv_id="WSport.za@SD" site_id="701">W-Sport</channel>
   <channel site="i.mjh.nz" lang="fr" xmltv_id="WalkerTexasRanger.us@France" site_id="PlutoTV/fr#60afa749ac7f3200078adb40">Walker Texas Ranger</channel>
-  <channel site="shahid.mbc.net" lang="en" xmltv_id="Wanasah.ae" site_id="414449">Wanasa</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="WarnerChannel.us@Colombia" site_id="warner_tv_panregional">Canal Warner TV (Panregional)</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="WarnerChannel.us@Mexico" site_id="mx#warner">Warner Channel</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="WarnerChannel.us@Panregional" site_id="warner_tv_panregional">Canal Warner TV (Panregional)</channel>
   <channel site="mi.tv" lang="es" xmltv_id="WarnerChannel.us@South" site_id="ar#warner-channel">Warner Channel</channel>
+  <channel site="startimestv.com" lang="en" xmltv_id="WarnerTV.fr@SD" site_id="464072645">WARNER TV</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="WarnerTV.ro@SD" site_id="warner-pl">Warner TV</channel>
   <channel site="tivie.id" lang="id" xmltv_id="WarnerTVAsia.us@SD" site_id="warner">Warner TV</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="WatchitKID.us@SD" site_id="Plex/au#697140a85d851f5e69414688-621672612c2627c068e73ad6">Watch it Kid</channel>
@@ -824,7 +843,6 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="WomensSportsNetwork.us@SD" site_id="Roku/all#11f70f2cc59750f4ad9a019d72ad17b1">Women&amp;apos;s Sports Network</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="Wonder.uk@SD" site_id="Plex/au#697140a85d851f5e69414688-5f74cf83ffbe690040689f4d">Wonder</channel>
   <channel site="meuguia.tv" lang="pt" xmltv_id="WooHoo.br@SD" site_id="WOO">Woohoo</channel>
-  <channel site="gigatv.3bbtv.co.th" lang="th" xmltv_id="WorkpointTV.th@SD" site_id="23">Workpoint</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="WorldBilliards.pl@SD" site_id="Plex/au#697140a85d851f5e69414688-68b9f334fc12601028c5651e">World Billiards TV</channel>
   <channel site="tvtv.us" lang="en" xmltv_id="WorldHarvestTV.us@SD" site_id="11514">World Harvest TV</channel>
   <channel site="i.mjh.nz" lang="de" xmltv_id="WorldPokerTour.us@Germany" site_id="PlutoTV/de#5ad9b7aae738977e2c312132">World Poker Tour</channel>
@@ -842,10 +860,7 @@
   <channel site="i.mjh.nz" lang="en" xmltv_id="YahooFinance.us@SD" site_id="Plex/au#697140a85d851f5e69414688-5f170f01b898490041b49dd1">Yahoo Finance</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Yakutiya24.ru" site_id="yakutia24">Якутия 24</channel>
   <channel site="i.mjh.nz" lang="fr" xmltv_id="Yaquelaveritequicompte.us@France" site_id="PlutoTV/fr#612e044c970e6f00083bcf3b">Y&amp;apos;a que la vérité qui compte</channel>
-  <channel site="tvpassport.com" lang="en" xmltv_id="YesNetwork.us@SD" site_id="yes-network/1953">YES Network</channel>
-  <channel site="teliatv.ee" lang="et" xmltv_id="YleTV1.fi@SD" site_id="et#12">YLE TV1</channel>
-  <channel site="teliatv.ee" lang="et" xmltv_id="YleTV2.fi@SD" site_id="et#13">YLE TV2</channel>
-  <channel site="telkussa.fi" lang="fi" xmltv_id="YleTeemaFem.fi@SD" site_id="13">Yle Teema &amp;amp; Fem</channel>
+  <channel site="teliatv.ee" lang="ru" xmltv_id="YleTV1.fi@SD" site_id="ru#12">YLE TV1</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="YoMTV.us@CA" site_id="PlutoTV/us#5d14fc31252d35decbc4080b">Yo! MTV</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="YoMTV.us@SD" site_id="PlutoTV/us#5d14fc31252d35decbc4080b">Yo! MTV</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="YuGiOh.us@SD" site_id="Roku/all#77946e082d8958f599087890aebf1623">Yu-Gi-Oh!</channel>
@@ -881,12 +896,18 @@
   <channel site="airtelxstream.in" lang="en" xmltv_id="ZeeUttarPradeshUttarakhand.in@SD" site_id="LIVETV_LIVETVCHANNEL_ZEE_UTTAR_PRADESH_UTTARAKHAND">Zee Uttar Pradesh Uttarakhand</channel>
   <channel site="musor.tv" lang="hu" xmltv_id="Zenebutik.hu@SD" site_id="ZENEBUTIK">Zenebutik TV</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="ZhejiangInternationalChannel.cn@SD" site_id="90556">ZHEJIANG INTERNATIONAL TV</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="ZiggoSport.nl@SD" site_id="ziggosport">Ziggo Sport</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="ZiggoSport2.nl@HD" site_id="ziggosport2">Ziggo Sport 2</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="ZiggoSport3.nl@HD" site_id="ziggosport3">Ziggo Sport 3</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="ZiggoSport4.nl@HD" site_id="ziggosport4">Ziggo Sport 4</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="ZiggoSport5.nl@HD" site_id="ziggosport5">Ziggo Sport 5</channel>
+  <channel site="tvgids.nl" lang="nl" xmltv_id="ZiggoSport6.nl@HD" site_id="ziggosport6">Ziggo Sport 6</channel>
   <channel site="chaines-tv.orange.fr" lang="fr" xmltv_id="ZitataTV.mq@SD" site_id="90403">ZITATA TV</channel>
+  <channel site="guidatv.sky.it" lang="it" xmltv_id="ZonaDAZN.it@SD" site_id="DTH#11402">DAZN 1</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="ZonaLatina.cl@SD" site_id="zona_latina">Canal Zona Latina</channel>
   <channel site="mytvsuper.com" lang="zh" xmltv_id="ZooMoo.sg@SD" site_id="ZOO">ZooMoo</channel>
   <channel site="gatotv.com" lang="es" xmltv_id="Zoom.co@SD" site_id="zoom_colombia">Canal ZOOM (Colombia)</channel>
   <channel site="airtelxstream.in" lang="en" xmltv_id="Zoom.in@SD" site_id="LIVETV_LIVETVCHANNEL_ZOOM">Zoom</channel>
-  <channel site="m.tv.sms.cz" lang="cs" xmltv_id="ZoomTV.pl" site_id="Zoom+TV">Zoom TV</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="Zvezda.ru@HD" site_id="zvezda">Звезда</channel>
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="ZvezdaPlus.ru@HD" site_id="zvezda-plus">Звезда Плюс</channel>
   <channel site="sky.com" lang="de" xmltv_id="ZweiMusicTelevision.de@SD" site_id="DE#774">Zwei Music Television</channel>
@@ -896,30 +917,9 @@
   <channel site="tv.dir.bg" lang="bg" xmltv_id="bTVCinema.bg@SD" site_id="58">bTV Cinema</channel>
   <channel site="tv.dir.bg" lang="bg" xmltv_id="bTVComedy.bg@SD" site_id="81">bTV Comedy</channel>
   <channel site="tv.dir.bg" lang="bg" xmltv_id="bTVLady.bg@SD" site_id="74">bTV Story (f.k.a bTV Lady)</channel>
-  <channel site="elcinema.com" lang="en" xmltv_id="beINDrama1.qa@SD" site_id="1309">beIN Drama</channel>
-  <channel site="bein.com" lang="ar" xmltv_id="beINGourmet.qa@SD" site_id="entertainment#12">beINGOURMET</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINMovies1Premiere.qa@SD" site_id="entertainment#1">beINMOVIES1</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINMovies2Action.qa@SD" site_id="entertainment#2">beINMOVIES2</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINMovies3Drama.qa@SD" site_id="entertainment#3">beINMOVIES3</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINMovies4Family.qa@SD" site_id="entertainment#4">beINMOVIES4</channel>
   <channel site="beinsports.com" lang="en" xmltv_id="beINSPORTSXTRA.us@SD" site_id="1ACADCF1-DFAC-480B-872C-53D51FE1B45D">beIN SPORTS XTRA</channel>
   <channel site="beinsports.com" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us@SD" site_id="5223E3D7-FB4E-4155-885A-9165996B22FA">beIN SPORTS XTRA ñ</channel>
-  <channel site="elcinema.com" lang="en" xmltv_id="beINSeries1.qa@SD" site_id="1327">BeIn Series HD 1</channel>
-  <channel site="elcinema.com" lang="en" xmltv_id="beINSeries2.qa@SD" site_id="1328">beIN Series HD 2</channel>
-  <channel site="starhubtvplus.com" lang="zh" xmltv_id="beINSports.qa@MENA" site_id="9f3a21bb-b934-4147-bfb9-888057ec0657">beIN Sports HD</channel>
-  <channel site="beinsports.com" lang="fr" xmltv_id="beINSports1.qa@France" site_id="66265DD1-D2AA-4A89-9412-2455186E90ED">beIN SPORTS 1</channel>
-  <channel site="beinsports.com" lang="en" xmltv_id="beINSports1.qa@MENA" site_id="7836FEA9-6B39-4A1A-8352-DC5FCB97A16C">beIN SPORTS 1</channel>
-  <channel site="starhubtvplus.com" lang="zh" xmltv_id="beINSports2.qa@MENA" site_id="6fb02848-2b74-4803-9661-ab4ff642764b">beIN Sports 2 HD</channel>
-  <channel site="starhubtvplus.com" lang="zh" xmltv_id="beINSports3.qa@MENA" site_id="249f5236-ca5d-416d-98b2-7e6961f1bccd">beIN Sports 3</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINSports4.qa@MENA" site_id="sports#4">beINSPORT4</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINSports5.qa@MENA" site_id="sports#5">beINSPORTS5</channel>
-  <channel site="nowplayer.now.com" lang="zh" xmltv_id="beINSports6.qa@MENA" site_id="646">beIN SPORTS 6</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINSports7.qa@MENA" site_id="sports#7">beINSPORTS7</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINSports8.qa@MENA" site_id="sports#8">beINSPORTS8</channel>
-  <channel site="bein.com" lang="en" xmltv_id="beINSports9.qa@MENA" site_id="sports#9">beINSPORTS9</channel>
-  <channel site="beinsports.com" lang="en" xmltv_id="beINSportsNews.qa@SD" site_id="7B558284-F996-4123-9584-1E5D01844270">beIN SPORTS NEWS</channel>
-  <channel site="beinsports.com" lang="en" xmltv_id="beINSportsXtra1.qa@SD" site_id="E3B37FA0-E582-45B2-BB8E-516E1A714EF6">beIN SPORTS XTRA 1</channel>
-  <channel site="beinsports.com" lang="en" xmltv_id="beINSportsXtra2.qa@SD" site_id="27E67022-B943-4913-9AF3-AFD3DAC9854B">beIN SPORTS XTRA 2</channel>
+  <channel site="beinsports.com" lang="fr" xmltv_id="beINSports2.qa@France" site_id="1E886E98-3104-4D8E-A97F-734B23108E8A">beIN SPORTS 2</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="bonappetit.us@SD" site_id="Roku/all#bab0626ab5655e569790befb4522806a">Bon Appetit</channel>
   <channel site="programtv.onet.pl" lang="pl" xmltv_id="dlaCiebietv.pl@SD" site_id="dlaciebie-tv-442">dlaCiebie.tv</channel>
   <channel site="ziggogo.tv" lang="nl" xmltv_id="ducktv.sk@HD" site_id="NL_000215_020005">ducktv</channel>
@@ -927,6 +927,7 @@
   <channel site="epg.iptvx.one" lang="ru" xmltv_id="ducktvPLUS.sk@SD" site_id="ducktv-plus">ducktv plus</channel>
   <channel site="tv.post.lu" lang="lb" xmltv_id="eldoTV.lu@SD" site_id="978b0170-8096-11e9-b5ca-f345a2ed0fbe">Eldo TV</channel>
   <channel site="sky.com" lang="de" xmltv_id="hrfernsehen.de@HD" site_id="DE#650">hr-fernsehen HD</channel>
+  <channel site="m.tv.sms.cz" lang="de" xmltv_id="hrfernsehen.de@SD" site_id="HR-fernsehen">HR-fernsehen</channel>
   <channel site="sat.tv" lang="en" xmltv_id="i24NEWSArabic.il@SD" site_id="1#33#I24 News Arabic">I24 News Arabic</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="i24NEWSEnglishWorld.il@SD" site_id="Flash/epg#i24-news">i24 News</channel>
   <channel site="canalplus.com" lang="fr" xmltv_id="i24NEWSFrench.il@SD" site_id="#362">I24 NEWS</channel>
@@ -942,7 +943,7 @@
   <channel site="m.tv.sms.cz" lang="cs" xmltv_id="tagesschau24.de@SD" site_id="tagesschau24">tagesschau24</channel>
   <channel site="freeview.co.uk" lang="en" xmltv_id="talkSPORT.uk@SD" site_id="64257#22592">talkSPORT</channel>
   <channel site="i.mjh.nz" lang="en" xmltv_id="tickerNews.au@SD" site_id="Flash/epg#ticker-news">Ticker News</channel>
-  <channel site="ontvtonight.com" lang="en" xmltv_id="truTV.us@East" site_id="us#69034109/trutv-hdtv-east">truTV HDTV (East)</channel>
   <channel site="tvpassport.com" lang="en" xmltv_id="truTV.us@West" site_id="trutv-usa--pacific-hd/18808">truTV USA - Pacific HD</channel>
   <channel site="mncvision.id" lang="en" xmltv_id="tvOne.id@HD" site_id="97">tvOne</channel>
+  <channel site="tv.sfr.fr" lang="fr" xmltv_id="viaTelePaese.fr@SD" site_id="1750">Télé Paese</channel>
 </channels>
